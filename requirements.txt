@@ -1,0 +1,6 @@
+matplotlib>=3.10.0
+numpy
+pillow
+pytest
+pytest-mpl
+jupyter
